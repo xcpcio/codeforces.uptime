@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/codeforces.com.ico",
     "slug": "codeforces",
     "status": "down",
-    "uptime": "78.87%",
-    "uptimeDay": "99.54%",
-    "uptimeWeek": "99.93%",
-    "uptimeMonth": "99.98%",
-    "uptimeYear": "83.57%",
-    "time": 598,
-    "timeDay": 134,
-    "timeWeek": 231,
-    "timeMonth": 304,
-    "timeYear": 495,
+    "uptime": "78.86%",
+    "uptimeDay": "69.94%",
+    "uptimeWeek": "95.71%",
+    "uptimeMonth": "99.01%",
+    "uptimeYear": "83.48%",
+    "time": 597,
+    "timeDay": 40,
+    "timeWeek": 211,
+    "timeMonth": 298,
+    "timeYear": 494,
     "dailyMinutesDown": {
       "2025-12-24": 343,
       "2025-12-23": 558,
@@ -103,7 +103,8 @@
       "2026-11-03": 138,
       "2026-11-13": 162,
       "2026-11-12": 102,
-      "2026-12-20": 7
+      "2026-12-21": 296,
+      "2026-12-20": 137
     }
   },
   {
@@ -112,15 +113,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/polygon.codeforces.com.ico",
     "slug": "polygon",
     "status": "down",
-    "uptime": "74.99%",
-    "uptimeDay": "99.55%",
-    "uptimeWeek": "99.94%",
-    "uptimeMonth": "99.99%",
+    "uptime": "74.98%",
+    "uptimeDay": "69.95%",
+    "uptimeWeek": "95.71%",
+    "uptimeMonth": "99.01%",
     "uptimeYear": "60.93%",
     "time": 461,
-    "timeDay": 275,
-    "timeWeek": 598,
-    "timeMonth": 684,
+    "timeDay": 45,
+    "timeWeek": 538,
+    "timeMonth": 663,
     "timeYear": 618,
     "dailyMinutesDown": {
       "2026-05-06": 284,
@@ -259,7 +260,6 @@
       "2025-12-24": 1440,
       "2025-12-23": 1440,
       "2025-12-22": 1440,
-      "2025-12-21": 1440,
       "2026-05-07": 102,
       "2026-05-20": 526,
       "2026-05-19": 398,
@@ -287,7 +287,8 @@
       "2026-11-03": 138,
       "2026-11-13": 162,
       "2026-11-12": 101,
-      "2026-12-20": 6
+      "2026-12-21": 296,
+      "2026-12-20": 137
     }
   },
   {
@@ -299,12 +300,12 @@
     "uptime": "99.13%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.99%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "96.48%",
-    "time": 960,
-    "timeDay": 624,
-    "timeWeek": 603,
-    "timeMonth": 717,
+    "time": 959,
+    "timeDay": 782,
+    "timeWeek": 625,
+    "timeMonth": 720,
     "timeYear": 976,
     "dailyMinutesDown": {
       "2026-01-20": 201,
@@ -357,15 +358,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/m2.codeforces.com.ico",
     "slug": "m2",
     "status": "down",
-    "uptime": "70.16%",
-    "uptimeDay": "99.56%",
-    "uptimeWeek": "99.94%",
-    "uptimeMonth": "99.99%",
+    "uptime": "70.15%",
+    "uptimeDay": "69.96%",
+    "uptimeWeek": "95.71%",
+    "uptimeMonth": "99.01%",
     "uptimeYear": "60.98%",
     "time": 288,
-    "timeDay": 181,
-    "timeWeek": 296,
-    "timeMonth": 373,
+    "timeDay": 56,
+    "timeWeek": 271,
+    "timeMonth": 365,
     "timeYear": 331,
     "dailyMinutesDown": {
       "2026-05-06": 284,
@@ -504,7 +505,6 @@
       "2025-12-24": 1440,
       "2025-12-23": 1440,
       "2025-12-22": 1440,
-      "2025-12-21": 1440,
       "2026-05-20": 526,
       "2026-05-19": 398,
       "2026-06-19": 106,
@@ -527,7 +527,8 @@
       "2026-11-03": 137,
       "2026-11-13": 162,
       "2026-11-12": 101,
-      "2026-12-20": 6
+      "2026-12-21": 296,
+      "2026-12-20": 137
     }
   },
   {
@@ -536,18 +537,17 @@
     "icon": "https://icons.duckduckgo.com/ip3/m3.codeforces.com.ico",
     "slug": "m3",
     "status": "down",
-    "uptime": "95.01%",
+    "uptime": "95.00%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "71.00%",
+    "uptimeYear": "70.92%",
     "time": 875,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 921,
+    "timeYear": 922,
     "dailyMinutesDown": {
-      "2025-12-21": 16,
       "2025-12-22": 22,
       "2025-12-28": 17,
       "2025-12-30": 29,
@@ -579,7 +579,8 @@
       "2026-08-20": 54,
       "2026-09-03": 840,
       "2026-09-02": 359,
-      "2026-12-20": 1310,
+      "2026-12-21": 296,
+      "2026-12-20": 1440,
       "2026-12-19": 1440,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
@@ -702,7 +703,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-20": 1310,
+      "2026-12-21": 296,
+      "2026-12-20": 1440,
       "2026-12-19": 1440,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
@@ -1065,8 +1067,7 @@
       "2025-12-25": 1440,
       "2025-12-24": 1440,
       "2025-12-23": 1440,
-      "2025-12-22": 1440,
-      "2025-12-21": 1440
+      "2025-12-22": 1440
     }
   },
   {
@@ -1075,7 +1076,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/codeforces.ml.ico",
     "slug": "ml",
     "status": "down",
-    "uptime": "41.66%",
+    "uptime": "41.65%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -1086,7 +1087,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-20": 1310,
+      "2026-12-21": 296,
+      "2026-12-20": 1440,
       "2026-12-19": 1440,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
@@ -1449,8 +1451,7 @@
       "2025-12-25": 1440,
       "2025-12-24": 1440,
       "2025-12-23": 1440,
-      "2025-12-22": 1440,
-      "2025-12-21": 1440
+      "2025-12-22": 1440
     }
   },
   {
@@ -1460,14 +1461,14 @@
     "slug": "cc",
     "status": "up",
     "uptime": "99.52%",
-    "uptimeDay": "89.79%",
+    "uptimeDay": "100.00%",
     "uptimeWeek": "94.03%",
     "uptimeMonth": "93.29%",
     "uptimeYear": "97.17%",
-    "time": 1508,
-    "timeDay": 423,
-    "timeWeek": 352,
-    "timeMonth": 308,
+    "time": 1503,
+    "timeDay": 466,
+    "timeWeek": 364,
+    "timeMonth": 319,
     "timeYear": 1493,
     "dailyMinutesDown": {
       "2026-07-23": 163,
@@ -1560,7 +1561,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-20": 1310,
+      "2026-12-21": 296,
+      "2026-12-20": 1440,
       "2026-12-19": 1440,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
@@ -1923,8 +1925,7 @@
       "2025-12-25": 1440,
       "2025-12-24": 1440,
       "2025-12-23": 1440,
-      "2025-12-22": 1440,
-      "2025-12-21": 1440
+      "2025-12-22": 1440
     }
   }
 ]
